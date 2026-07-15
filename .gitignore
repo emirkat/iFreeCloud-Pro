@@ -5,3 +5,5 @@ backend/node_modules/electron/dist/Electron.app
 backend/node_modules/electron
 backend/node_modules/
 backend/.env
+generate_screenshots.js
+backend/capture_screenshots.js
