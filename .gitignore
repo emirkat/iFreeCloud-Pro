@@ -4,3 +4,4 @@ backend/node_modules/electron/dist/Electron.app
 *.app
 backend/node_modules/electron
 backend/node_modules/
+backend/.env
